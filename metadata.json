@@ -1,0 +1,6 @@
+{
+  "name": "Axis Bank",
+  "description": "Official Axis Bank card management, limit enhancement, dispute resolution, and rewards portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
